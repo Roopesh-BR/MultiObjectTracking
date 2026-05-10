@@ -1,6 +1,4 @@
-# Sensor Fusion and 3D Object Tracking
-
-**Udacity Self-Driving Car Engineer Nanodegree — Course 2 Final Project**
+# Sensor Fusion and 3D Multi Object Tracking
 
 Real-time multi-object tracking on the Waymo Open Dataset using a deep-learning LiDAR detector fused with camera measurements through an Extended Kalman Filter.
 
