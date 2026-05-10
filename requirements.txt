@@ -1,0 +1,13 @@
+numpy
+opencv-python
+protobuf
+easydict
+torch
+torchvision
+torchaudio
+pillow
+matplotlib
+wxpython
+shapely
+tqdm
+open3d

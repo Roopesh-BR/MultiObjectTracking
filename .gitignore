@@ -1,0 +1,42 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Waymo dataset files (large .tfrecord files, download separately)
+dataset/
+
+# Pre-computed intermediate results (regeneratable via loop_over_dataset.py)
+results/
+
+# Pretrained model weights (large binary files, download links in README)
+tools/objdet_models/darknet/pretrained/*.pth
+tools/objdet_models/resnet/pretrained/*.pth
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# IDE / editor
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code internal memory
+.claude/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Scratch / experimental files
+student/objdet_detect_exp.py
+"student/objdet_eval - Copy.py"
+student/*_exp.py
+student/* - Copy.py
